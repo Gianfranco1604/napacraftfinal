@@ -1,0 +1,1 @@
+1|bolso|55|bolso de prueba|prod_1.webp
